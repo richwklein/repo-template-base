@@ -26,7 +26,7 @@ Install the audit skill (`npx skills add richwklein/skills`), then run `/repo-te
 ## Conventions
 
 - Commits: [Conventional Commits](https://www.conventionalcommits.org/). See [`AGENTS.md`](AGENTS.md).
-- Branching: `main` is protected; squash or rebase merges only; PRs required.
+- Branching: `main` is protected; squash merges only; PRs required.
 - Signed commits: required by ruleset.
 
 ## License
