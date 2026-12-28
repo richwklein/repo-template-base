@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.4.2](https://github.com/richwklein/repo-template-base/compare/v0.4.1...v0.4.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **ci:** run PR labeler on pull_request instead of pull_request_target ([#57](https://github.com/richwklein/repo-template-base/issues/57)) ([2a489a5](https://github.com/richwklein/repo-template-base/commit/2a489a507828762d1e8c608c4169400de15e6997))
+
+
+### Documentation
+
+* state squash-only merge policy ([#58](https://github.com/richwklein/repo-template-base/issues/58)) ([8c15448](https://github.com/richwklein/repo-template-base/commit/8c15448b71ce5d693385d632822df98b0eef31bb))
+
+
+### Miscellaneous Chores
+
+* **deps:** update shared GitHub Actions ([#52](https://github.com/richwklein/repo-template-base/issues/52)) ([5085bd1](https://github.com/richwklein/repo-template-base/commit/5085bd1bc47ef09da249ca4757e0f53382a6000a))
+
 ## [0.4.1](https://github.com/richwklein/repo-template-base/compare/v0.4.0...v0.4.1) (2026-09-05)
 
 
